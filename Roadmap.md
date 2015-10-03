@@ -8,13 +8,16 @@
 * Multiple channels
 * Display username in message stream
 * Solid design and looks
+* History is saved on the server in the database
 
-**Version 1.0 — basic functionallity**
+**Version 1.0 — basic functionality**
 
 * User registration and authorization
 * Direct messages
-* History is saved on the server in the database
+* Message status and mark us read
 * Notifications
+* Improve loading of history (do not load all messages at once)
+* Various UI improvements
 
 **Version 1.x+ — bells and whistles**
 
