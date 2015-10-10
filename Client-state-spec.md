@@ -12,7 +12,8 @@ State {
   channels:[
     {
       id: 123,
-      name: 'Channel name'
+      name: 'Channel name',
+      lastReadDate: Date,
     },
   ],
   users: [
