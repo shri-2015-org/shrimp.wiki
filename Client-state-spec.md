@@ -13,7 +13,8 @@ State {
     {
       id: 123,
       name: 'Channel name',
-      lastReadDate: Date,
+      joined: false,
+      lastSeen: Date,
     },
   ],
   users: [
