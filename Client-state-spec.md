@@ -19,7 +19,7 @@ State {
   users: [
     {
       id: 1,
-      nick: '',
+      email: 'vasya@pupkin.com',
       name: 'Vasya',
       avatar: 'image.jpg',
       isOnline: false
