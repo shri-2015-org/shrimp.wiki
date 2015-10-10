@@ -12,8 +12,7 @@ State {
   channels:[
     {
       id: 123,
-      name: 'Channel name',
-      userIds: [1,2]
+      name: 'Channel name'
     },
   ],
   users: [
