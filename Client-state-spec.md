@@ -15,6 +15,7 @@ State {
       name: 'Channel name',
       joined: false,
       lastSeen: Date,
+      isFavorite: false,
     },
   ],
   users: [
@@ -29,6 +30,7 @@ State {
   local: {
     userId: 123,
     currentChannelId: 0,
+    language: 'en'
   },
 }
 ```
